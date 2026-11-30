@@ -4,6 +4,10 @@ Operator-visible history. Update **only at commit time** from `git diff --cached
 
 ## Unreleased
 
+### Documentation
+
+- README and site home describe three attachment paths: ARO HCP, ARO Classic, and OSD on GCP, with shared apply/bootstrap flow and path-specific overlays.
+
 ### OSD GCP on the Classic and HCP baseline
 
 - Bootstrap keeps `GITOPS_PLATFORM` (`azure-classic` or `azure-hcp`) and `GITOPS_PATH`. An `osd-gcp` installer, or `GITOPS_OVERLAY=osd-gcp`, selects `gitops/overlays/osd-gcp` and the Hyperdisk metadata ConfigMap.
